@@ -1,0 +1,7 @@
+azure-storage-queue
+azure-storage-blob
+opencv-python
+numpy
+pytesseract
+python-Levenshtein
+python-dotenv

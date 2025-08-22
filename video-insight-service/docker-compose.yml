@@ -1,0 +1,8 @@
+version: "3"
+services:
+  video-insight-service:
+    build: .
+    image: video-insight-service:latest
+    env_file:
+      - .env
+    container_name: video-insight-service
